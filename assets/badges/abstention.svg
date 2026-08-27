@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="20" role="img" aria-label="Abstention: and Deferral">
+  <title>Abstention: and Deferral</title>
+  <linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+  <clipPath id="r"><rect width="178" height="20" rx="3" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)"><rect width="82" height="20" fill="#374151"/><rect x="82" width="96" height="20" fill="#d97706"/><rect width="178" height="20" fill="url(#s)"/></g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-size="11">
+    <text x="41.0" y="15" fill="#010101" fill-opacity=".3">Abstention</text><text x="41.0" y="14">Abstention</text>
+    <text x="130.0" y="15" fill="#010101" fill-opacity=".3">and Deferral</text><text x="130.0" y="14">and Deferral</text>
+  </g>
+</svg>
