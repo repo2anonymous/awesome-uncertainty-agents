@@ -402,7 +402,6 @@ def build_badges(paper_count: int, survey_count: int, first_year: int, last_year
         ("surveys.svg", "Surveys", str(survey_count), "7c3aed"),
         ("coverage.svg", "Coverage", f"{first_year}-{last_year}", "0891b2"),
         ("license.svg", "License", "MIT", "84cc16"),
-        ("generated.svg", "README", "Auto-generated", "f97316"),
         ("prs.svg", "PRs", "Welcome", "ec4899"),
         ("uq.svg", "Uncertainty", "Quantification", "f97316"),
         ("agents.svg", "LLM", "Agents", "2563eb"),
@@ -683,7 +682,6 @@ def header_block() -> list[str]:
         "![Surveys](assets/badges/surveys.svg) "
         "![Coverage](assets/badges/coverage.svg) "
         "[![License: MIT](assets/badges/license.svg)](LICENSE) "
-        "[![Auto-generated](assets/badges/generated.svg)](scripts/build_readme.py) "
         "[![PRs Welcome](assets/badges/prs.svg)](CONTRIBUTING.md) "
         "[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
         "",

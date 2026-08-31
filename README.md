@@ -7,7 +7,7 @@
 </picture>
 </h1>
 
-![Papers](assets/badges/papers.svg) ![Surveys](assets/badges/surveys.svg) ![Coverage](assets/badges/coverage.svg) [![License: MIT](assets/badges/license.svg)](LICENSE) [![Auto-generated](assets/badges/generated.svg)](scripts/build_readme.py) [![PRs Welcome](assets/badges/prs.svg)](CONTRIBUTING.md) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![Papers](assets/badges/papers.svg) ![Surveys](assets/badges/surveys.svg) ![Coverage](assets/badges/coverage.svg) [![License: MIT](assets/badges/license.svg)](LICENSE) [![PRs Welcome](assets/badges/prs.svg)](CONTRIBUTING.md) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 ![Topic: Uncertainty Quantification](assets/badges/uq.svg) ![Topic: LLM Agents](assets/badges/agents.svg) ![Topic: Calibration](assets/badges/calibration.svg) ![Topic: Abstention](assets/badges/abstention.svg) ![Topic: Multi-Agent](assets/badges/multiagent.svg)
 
